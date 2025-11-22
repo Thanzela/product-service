@@ -1,0 +1,5 @@
+com\squad5\ewallet\product\repository\ProductRepository.class
+com\squad5\ewallet\product\controller\ProductsController.class
+com\squad5\ewallet\product\entity\Products.class
+com\squad5\ewallet\product\service\ProductserviceImpl.class
+com\squad5\ewallet\product\ProductServiceApplication.class
